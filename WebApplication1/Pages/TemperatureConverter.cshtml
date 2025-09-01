@@ -1,0 +1,14 @@
+﻿@page
+@model WebApplication1.Pages.TemperatureConverterModel
+@{
+}
+
+<form method="post">
+	<input name="Celsius" value="@Model.Celsius"/>
+	<button type="submit">Convert</button>
+</form>
+
+@if (Model.Fahrenheit != null)
+{
+	<p>@Model.Celsius °C = @Model.Fahrenheit °F</p>
+}

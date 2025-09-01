@@ -1,0 +1,14 @@
+﻿@page
+@model WebApplication1.Pages.HelloModel
+@{
+}
+
+<form method="post">
+	<input name="UserName" value="@Model.UserName" placeholder="User name: "/>
+	<button type="submit">Say hello</button>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.Message))
+{
+	<p>@Model.Message</p>
+}

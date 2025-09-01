@@ -1,0 +1,17 @@
+﻿@page
+@model WebApplication1.Pages.ContactModel
+@{
+}
+
+<form method="post">
+	<input name="Name" value="@Model.Name" placeholder="Name:"/> <br/>
+	<input name="Email" value="@Model.Email" placeholder="Email:" /> <br />
+	<textarea name="Message" placeholder="Message:"></textarea> <br />
+	<button type="submit">Send</button>
+</form>
+
+
+@if (!string.IsNullOrEmpty(Model.ThankYouMessage))
+{
+	<p>@Model.ThankYouMessage</p>
+}
